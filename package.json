@@ -22,7 +22,7 @@
     "test": "test"
   },
   "dependencies": {
-    "ripple-keypairs": "^1.1.4",
+    "ripple-keypairs": "^2.0.0",
     "xrpl-binary-codec-prerelease": "^9.0.0"
   },
   "devDependencies": {
